@@ -1,0 +1,6 @@
+{
+  "name": "Institutional Portfolio Decision Intelligence Digital Twin",
+  "description": "Multi-agent financial digital twin combining macroeconomic simulation, scenario stress testing, risk analytics, and explainable AI decision fusion for institutional investment committees.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
